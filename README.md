@@ -23,7 +23,7 @@ $env:PYTHONUTF8 = "1"
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 python scripts/setup_pp.py                    # tải code upstream + weights (~20 MB); không có git: python scripts/setup_pp.py --download-zip
-$DataVF = "C:\duong-dan\Data-VF"
+$DataVF = "D:\VinUni\K5-L2B-Day14-2A202604061-DoAnhHoang-PointPillars-Prelabel\data\Data-VF"
 python scripts/pp_selftest.py --data "$DataVF"
 ```
 
