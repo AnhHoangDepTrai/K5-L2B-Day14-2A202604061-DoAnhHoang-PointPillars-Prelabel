@@ -42,9 +42,11 @@ Số đo từ `scripts/pp_prelabel.py --frames d14_2a202604061/frames_B.txt --co
 
 | Xóa | Thêm | Sửa | Chi phí |
 |---:|---:|---:|---:|
-| | | | |
+| 255 | 17 | 6 | 96.5 |
 
-- Loại box tốn công sửa nhất ở tập B: ...
+- Loại box tốn công sửa nhất ở tập B:
+  - Nếu xét theo tổng chi phí đóng góp: Box thừa cần xóa chiếm phần lớn nhất với 255 box (tương ứng 255 × 0.3 = 76.5 điểm chi phí, chiếm 79.3% tổng chi phí). Nguyên nhân do mô hình PointPillars dự đoán tới 390 box trên 12 frame, tạo ra rất nhiều box nhiễu ở hai bên đường, vỉa hè hoặc các cụm điểm thưa thớt mà thực tế chỉ có 152 vật thể thật.
+  - Nếu xét theo đơn giá thao tác: Box bị sót cần thêm (Add) tốn công nhất (trọng số 1.0/box so với 0.3 của xóa), với 17 box cần thêm đóng góp 17.0 chi phí. Đây chủ yếu là các đối tượng nhỏ như người đi bộ (Pedestrian), xe máy/xe đạp (Cyclist) hoặc xe bị che khuất mà mô hình pre-trained KITTI bỏ sót.
 
 ## 5. Giới hạn
 
