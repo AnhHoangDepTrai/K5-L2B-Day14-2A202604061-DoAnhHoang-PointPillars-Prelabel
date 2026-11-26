@@ -1,4 +1,4 @@
-python scripts/pp_prelabel.py --data "$DataVF" --frames "d14_2a202604061/frames_A.txt" --out "d14_2a202604061/pred_A.json" --plot "d14_2a202604061/png_A"# D14-2A202604061-B seed_tag=82ac3100fd
+# D14-2A202604061-B seed_tag=82ac3100fd
 s01f09
 s01f29
 s01f45
